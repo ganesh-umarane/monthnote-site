@@ -2,3 +2,10 @@
 @media(max-width:980px){nav{gap:18px}.buttons{gap:14px}.hero{gap:4%}#shots button{flex-basis:33%}.float{left:-2%;padding:12px;gap:7px}.intro h1{font-size:6.6vw}.button,#watch{font-size:15px}.button{padding:14px 18px}}
 @media(max-width:760px){nav{display:none}.bar{height:75px}.brand{font-size:20px;gap:7px}.brand img{width:34px;border-radius:10px}.web{font-size:13px;padding:8px 13px}.hero,.demo,.plans{display:flex;flex-direction:column;gap:32px}.intro h1{font-size:clamp(51px,12vw,78px)}.intro h1 br:nth-child(2){display:none}.hero{padding:40px 0 50px;align-items:stretch}.intro p{margin:20px 0 24px}.art{height:500px;border-radius:32px}.phone{width:234px}.float{font-size:13px;bottom:12%}.float b{font-size:18px}.intro small{font-size:12px}.row{align-items:flex-end}.arrows{gap:6px;margin:0 0 18px 5px}.arrows button{width:35px;height:35px;font-size:20px}#shots button{flex-basis:min(75%,290px)}#tour,#plans,#faq,.demo{padding:52px 0}article{padding:25px}.plans{gap:14px}footer .brand{width:100%}footer{gap:15px}.buttons{gap:10px}.buttons>*{flex:auto}.demo video{width:min(100%,320px)}}
 @media(prefers-reduced-motion:reduce){html,#shots{scroll-behavior:auto}.button{transition:none}}
+
+.buttons .web{text-align:center;text-decoration:none;padding-block:14px;border-color:#729781}
+.intro .buttons+.buttons{margin-top:16px}
+.intro .buttons small{margin:0}
+.end .buttons{justify-content:center;margin-top:28px}
+.end .buttons a{margin:0}
+@media(max-width:480px){.buttons .web{padding:12px}.intro .buttons+.buttons{justify-content:space-between}.intro .buttons+.buttons>*{flex:none}.end .buttons{max-width:360px;margin-inline:auto}}
